@@ -1,5 +1,6 @@
 # 
-Olá, eu sou a Ana Paula
+Olá, eu sou a Ana Paula 
+
 **Estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS | 
 Me preparando para o mercado de tecnologia**   --- 
 ## - - - --- 
@@ -17,6 +18,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> 
 </div>  
 ## - - - 
+
 ## 
 Como me encontrar 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the
