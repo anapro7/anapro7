@@ -1,6 +1,7 @@
 ## Hi there 👋
-
-<!--
+👩🏻‍🎓 Estudante de Desenvolvimento de sistemas
+💻 Focado em Phyton, HTML e CSS
+📧 Contato: anappprs@gmail.com 
 **anapro7/anapro7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
