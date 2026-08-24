@@ -1,13 +1,14 @@
 # 
-Olá, eu sou a Ana Paula 
+Olá, eu sou a Ana Paula 👋🏻
 
-**Estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS | 
-Me preparando para o mercado de tecnologia**   --- 
+👩🏻‍🎓**Estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS **
+
+Me preparando para o mercado de tecnologia.
 ## - - - --- 
 ## 
-Sobre mim   
-Atualmente cursando **Técnico em Desenvolvimento de Sistemas**   
-Interesse especial em **projetos web** e **desenvolvimento front-end**   
+Sobre mim:   
+👩🏻‍🎓Atualmente cursando **Técnico em Desenvolvimento de Sistemas**   
+💻Interesse especial em **projetos web** e **desenvolvimento front-end**   
 Tecnologias que estudo   
 <div style="display: inline_block"><br> 
 <img align="center" alt="Python" height="40" width="40" 
@@ -20,10 +21,8 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
 ## - - - 
 
 ## 
-Como me encontrar 
+📧Como me encontrar 
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the
-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/ana-paula-rodrigues-de-oliveira-2a32b2249?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-thebadge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/SEU-LINKEDIN](https://www.linkedin.com/in/ana-paula-rodrigues-de-oliveira-2a32b2249?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the
-badge&logo=gmail&logoColor=white)](mailto:anappprs@gmail.com) 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-thebadge&logo=gmail&logoColor=white)](mailto:anappprs@gmail.com) 
